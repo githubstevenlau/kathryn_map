@@ -645,7 +645,7 @@ async function initMap() {
     const bandbHotelMarker = new AdvancedMarkerElement({
         map,
         position: bandbHotel,
-        title: "B&B HOTEL Marne-la-Vallée d\'Europe",
+        title: "B&B HOTEL Marne-la-Vallée Val d\'Europe",
     });
 
     bandbHotelMarker.addListener("click", () => {
