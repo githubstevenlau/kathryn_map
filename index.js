@@ -683,6 +683,18 @@ async function initMap() {
             map,
         });
     });
+
+    // Healesville Sanctuary 20 Oct 2026
+    const healesvilleSanctuary = { lat: , lng:  };
+
+    const healesvilleSanctuaryContentString =
+        '<div id="content">' +
+        '<div id="siteNotice">Kat and Steven Australia October 2026</div>' +
+        '<h1 id="firstHeading" class="firstHeading">Healesville Sanctuary</h1>' +
+        '<div id="bodyContent">' +
+        'Healesville Sanctuary' +
+        '</div>' +
+        '</div>';
 }
 
 window.initMap = initMap();
