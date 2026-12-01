@@ -685,7 +685,7 @@ async function initMap() {
     });
 
     // Healesville Sanctuary 20 Oct 2026
-    const healesvilleSanctuary = { lat: , lng:  };
+    const healesvilleSanctuary = { lat: -37.683605439123816, lng: 145.53160543012774 };
 
     const healesvilleSanctuaryContentString =
         '<div id="content">' +
