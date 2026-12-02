@@ -1,0 +1,118 @@
+[
+  {
+    "id": "home",
+    "title": "Home",
+    "description": "Home",
+    "position": {
+      "lat": 51.41440159227802,
+      "lng": -0.007830720535929274
+    }
+  },
+  {
+    "id": "boccaSocial",
+    "title": "Bocca Social",
+    "description": "First date 10 Dec 2022",
+    "position": {
+      "lat": 51.408444990057625,
+      "lng": -0.025301557502771018
+    },
+    "images": [
+      {
+        "src": "./images/bocca0.jpg",
+        "alt": "Bocca Social entrance",
+        "caption": "Bocca Social, Beckenham"
+      },
+      {
+        "src": "./images/bocca1.jpg",
+        "alt": "Bocca Social entrance",
+        "caption": "Menu"
+      }
+    ]
+  },
+  {
+    "id": "hotel-jakarta",
+    "title": "Hotel Jakarta",
+    "description": "The beautiful hotel for our stay 25-26 April 2023, our first holiday together.",
+    "position": {
+      "lat": 52.37950628254069,
+      "lng": 4.922408613241471
+    },
+    "images": [
+      {
+        "src": "./images/hotel_jakarta.jpg",
+        "alt": "Hotel Jakarta",
+        "caption": "Hotel Jakarta"
+      }
+    ],
+    "groupId": "amsterdam-2023",
+    "groupTitle": "Kathryn and Steven Amsterdam 25-27 April 2023",
+    "order": 1,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "seafood-amsterdam",
+    "title": "Seafood Bar",
+    "description": "Dinner first day 25 April 2023 before our visit to the Rijksmuseum",
+    "position": {
+      "lat": 52.36047384612517,
+      "lng": 4.878747481970813
+    },
+    "groupId": "amsterdam-2023",
+    "groupTitle": "Kathryn and Steven Amsterdam 25-27 April 2023",
+    "order": 2,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "rijksmuseum",
+    "title": "Rijksmuseum",
+    "description": "The Vermeer exhibition at the Rijksmuseum 25 April 2025",
+    "position": {
+      "lat": 52.36,
+      "lng": 4.8852
+    },
+    "images": [
+      {
+        "src": "./images/rijks_vermeer.jpg",
+        "alt": "Rijksmuseum Vermeer exhibition",
+        "caption": "Rijksmuseum Vermeer exhibition"
+      }
+    ],
+    "groupId": "amsterdam-2023",
+    "groupTitle": "Kathryn and Steven Amsterdam 25-27 April 2023",
+    "order": 3,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "keukenhof",
+    "title": "Keukenhof",
+    "description": "Perfect timing for when we visited 26 April 2023, the beautiful tulips were in full bloom.",
+    "position": {
+      "lat": 52.26975309745833,
+      "lng": 4.547123268622359
+    },
+    "images": [
+      {
+        "src": "./images/keukenhof.jpg",
+        "alt": "Keukenhof",
+        "caption": "Keukenhof"
+      }
+    ],
+    "groupId": "amsterdam-2023",
+    "groupTitle": "Kathryn and Steven Amsterdam 25-27 April 2023",
+    "order": 4,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "anne-frank-house",
+    "title": "Anne Frank House",
+    "description": "Visit to the Anne Frank Museum on 26 April 2023",
+    "position": {
+      "lat": 52.3752,
+      "lng": 4.884
+    },
+    "groupId": "amsterdam-2023",
+    "groupTitle": "Kathryn and Steven Amsterdam 25-27 April 2023",
+    "order": 5,
+    "colour": "#2563eb"
+  }
+]
