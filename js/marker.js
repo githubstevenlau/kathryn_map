@@ -1,0 +1,71 @@
+import { createPopup } from "./popup.js";
+
+export class TravelMarker {
+
+    constructor(map, location, infoWindow) {
+        this.map = map;
+        this.location = location;
+        this.infoWindow = infoWindow;
+
+        this.marker = this.createMarker();
+        this.registerEvents();
+    }
+
+    createMarker() {
+
+        const {
+            AdvancedMarkerElement,
+            PinElement
+        } = google.maps.marker;
+
+        const pin = new PinElement({
+            background: this.location.colour ?? "#dc2626",
+            borderColor: "#ffffff",
+            glyphColor: "#ffffff",
+            glyphText: String(this.location.order ?? ""),
+            scale: 1.1
+        });
+
+        const marker = new AdvancedMarkerElement({
+            map: this.map,
+            position: this.location.position,
+            title: this.location.title ?? "Visited location",
+            gmpClickable: true
+        });
+
+        marker.append(pin);
+
+        return marker;
+    }
+
+    registerEvents() {
+        this.marker.addEventListener("gmp-click", () => {
+            this.showPopup();
+        });
+    }
+
+    showPopup() {
+        this.infoWindow.close();
+
+        this.infoWindow.setContent(
+            createPopup(this.location)
+        );
+
+        this.infoWindow.open({
+            map: this.map,
+            anchor: this.marker
+        });
+    }
+
+    setVisible(visible) {
+        this.marker.map = visible ? this.map : null;
+    }
+
+    getGroupId() {
+        return this.location.groupId;
+    }
+
+    getPosition() {
+        return this.location.position;
+    }
+}
