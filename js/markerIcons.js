@@ -1,12 +1,15 @@
 const markerIcons = {
-    hotel: "hotel.svg",
-    restaurant: "restaurant.svg",
-    museum: "museum.svg",
     airport: "airport.svg",
-    cafe: "cafe.svg",
     attraction: "attraction.svg",
-    shopping: "shopping.svg",
+    cafe: "cafe.svg",
+    flower: "flower.svg",
+    hotel: "hotel.svg",
+    museum: "museum.svg",
+    music: "music.svg",
     park: "park.svg",
+    restaurant: "restaurant.svg",
+    rollercoaster: "rollercoaster.svg",
+    shopping: "shopping.svg",
     default: "default.svg"
 };
 

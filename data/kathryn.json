@@ -88,6 +88,7 @@
   {
     "id": "keukenhof",
     "title": "Keukenhof",
+    "category": "flower",
     "description": "Perfect timing for when we visited 26 April 2023, the beautiful tulips were in full bloom.",
     "position": {
       "lat": 52.26975309745833,
@@ -121,6 +122,7 @@
   {
     "id": "roundhouse",
     "title": "Roundhouse",
+    "category": "music",
     "description": "description",
     "bulletPoints": [
       "24 Oct 2023 Ellie Goulding"
