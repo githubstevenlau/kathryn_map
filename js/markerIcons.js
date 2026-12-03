@@ -1,6 +1,7 @@
 const markerIcons = {
     airport: "airport.svg",
     attraction: "attraction.svg",
+    bar: "bar.svg",
     cafe: "cafe.svg",
     flower: "flower.svg",
     hotel: "hotel.svg",

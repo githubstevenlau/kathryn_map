@@ -109,7 +109,7 @@
   {
     "id": "anne-frank-house",
     "title": "Anne Frank House",
-    "description": "Visit to the Anne Frank Museum on 26 April 2023",
+    "description": "Visit to Anne Frank House on 26 April 2023",
     "position": {
       "lat": 52.3752,
       "lng": 4.884
@@ -146,6 +146,27 @@
         "src": "./images/hotel_jakarta.jpg",
         "alt": "Sallés Pere IV",
         "caption": "Sallés Pere IV"
+      }
+    ],
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 1,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "icebarcelona",
+    "title": "Icebarcelona",
+    "category": "bar",
+    "description": "Our first activity in Barcelona on 7 April 2024",
+    "position": {
+      "lat": 41.38556354344581,
+      "lng": 2.197352671163502
+    },
+    "images": [
+      {
+        "src": "./images/icebar.jpg",
+        "alt": "Icebarcelona",
+        "caption": "Icebarcelona"
       }
     ],
     "groupId": "barcelona-2024",
