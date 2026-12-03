@@ -114,5 +114,17 @@
     "groupTitle": "Kathryn and Steven Amsterdam 25-27 April 2023",
     "order": 5,
     "colour": "#2563eb"
+  },
+  {
+    "id": "roundhouse",
+    "title": "Roundhouse",
+    "description": "description",
+    "bulletPoints": [
+      "24 Oct 2023 Ellie Goulding"
+    ],
+    "position": {
+      "lat": 51.54338461388903,
+      "lng": -0.1518797288351854
+    }
   }
 ]
