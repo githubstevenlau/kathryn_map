@@ -11,6 +11,7 @@
   {
     "id": "boccaSocial",
     "title": "Bocca Social",
+    "category": "restaurant",
     "description": "First date 10 Dec 2022",
     "position": {
       "lat": 51.408444990057625,
@@ -32,6 +33,7 @@
   {
     "id": "hotel-jakarta",
     "title": "Hotel Jakarta",
+    "category": "hotel",
     "description": "The beautiful hotel for our stay 25-26 April 2023, our first holiday together.",
     "position": {
       "lat": 52.37950628254069,
@@ -52,6 +54,7 @@
   {
     "id": "seafood-amsterdam",
     "title": "Seafood Bar",
+    "category": "restaurant",
     "description": "Dinner first day 25 April 2023 before our visit to the Rijksmuseum",
     "position": {
       "lat": 52.36047384612517,
@@ -130,6 +133,7 @@
   {
     "id": "sallespere",
     "title": "Sallés Pere IV",
+    "category": "hotel",
     "description": "The lovely hotel where we stayed 7-10 April 2024, great location with a spa, pool and rooftop bar.",
     "position": {
       "lat": 41.39695216566915,

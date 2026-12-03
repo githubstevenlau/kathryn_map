@@ -1,4 +1,5 @@
 import { createPopup } from "./popup.js";
+import { getMarkerIcon} from "./markerIcons.js";
 
 export class TravelMarker {
 
@@ -18,12 +19,15 @@ export class TravelMarker {
             PinElement
         } = google.maps.marker;
 
+        const icon = getMarkerIcon(
+            this.location.category
+        );
+
         const pin = new PinElement({
             background: this.location.colour ?? "#dc2626",
             borderColor: "#ffffff",
-            glyphColor: "#ffffff",
-            glyphText: String(this.location.order ?? ""),
-            scale: 1.1
+            glyphSrc: icon,
+            scale: 1.3
         });
 
         const marker = new AdvancedMarkerElement({
