@@ -181,3 +181,25 @@ select {
     outline: 2px solid #2563eb;
     outline-offset: 3px;
 }
+
+.popup-bullet-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 14px 0 6px;
+}
+
+.popup-bullet-list {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 8px 0 12px;
+}
+
+.popup-bullet-list li {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+}
+
+.popup-bullet-list li::marker {
+    color: #2563eb;
+}
