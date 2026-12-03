@@ -126,5 +126,25 @@
       "lat": 51.54338461388903,
       "lng": -0.1518797288351854
     }
+  },
+  {
+    "id": "sallespere",
+    "title": "Sallés Pere IV",
+    "description": "The lovely hotel where we stayed 7-10 April 2024, great location with a spa, pool and rooftop bar.",
+    "position": {
+      "lat": 41.39695216566915,
+      "lng": 2.1924138317727158
+    },
+    "images": [
+      {
+        "src": "./images/hotel_jakarta.jpg",
+        "alt": "Sallés Pere IV",
+        "caption": "Sallés Pere IV"
+      }
+    ],
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 1,
+    "colour": "#2563eb"
   }
 ]

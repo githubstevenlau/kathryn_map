@@ -1,4 +1,6 @@
 import { TravelMarker } from "./marker.js";
+import { config } from "./config.js";
+import { loadLocations } from "./locationService.js";
 
 const markers = [];
 const routes = new Map();
@@ -19,7 +21,7 @@ export async function initMap() {
             lng: 2.3522
         },
         zoom: 6,
-        mapId: "DEMO_MAP_ID",
+        mapId: config.googleMaps.mapId,
         streetViewControl: false,
         mapTypeControl: false
     });
@@ -28,13 +30,7 @@ export async function initMap() {
         maxWidth: 320
     });
 
-    const response = await fetch("./data/locations.json");
-
-    if (!response.ok) {
-        throw new Error("Unable to load locations");
-    }
-
-    const locations = await response.json();
+    const locations = await loadLocations();
 
     locations.forEach(location => {
         const marker = new TravelMarker(
@@ -50,6 +46,8 @@ export async function initMap() {
 
     //drawRoutes(groups);
     createHolidayFilter(groups);
+    //createRouteToggle();
+    //updateRouteVisibility();
     fitVisibleMarkers(markers);
 }
 
@@ -154,6 +152,7 @@ function filterMarkers(groupId) {
 
     fitVisibleMarkers(visibleMarkers);
 }
+
 function fitVisibleMarkers(visibleMarkers) {
 
     if (visibleMarkers.length === 0) {
