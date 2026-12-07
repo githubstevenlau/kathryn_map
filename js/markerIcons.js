@@ -4,6 +4,7 @@ const markerIcons = {
     bar: "bar.svg",
     cafe: "cafe.svg",
     flower: "flower.svg",
+    gallery: "gallery.svg",
     hotel: "hotel.svg",
     museum: "museum.svg",
     music: "music.svg",
@@ -11,7 +12,7 @@ const markerIcons = {
     restaurant: "restaurant.svg",
     rollercoaster: "rollercoaster.svg",
     shopping: "shopping.svg",
-    default: "default.svg"
+ //   default: "default.svg"
 };
 
 export function getMarkerIcon(category) {

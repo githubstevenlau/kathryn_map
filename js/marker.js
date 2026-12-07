@@ -23,12 +23,28 @@ export class TravelMarker {
             this.location.category
         );
 
+        const pinOptions = {
+            background: this.location.color ?? "#dc2626",
+            borderColor: "#ffffff",
+            glyphColor: "#ffffff",
+            scale: 1.3
+        };
+
+        if (icon) {
+            pinOptions.glyphSrc = icon;
+        } else {
+            pinOptions.glyphText = "";
+        }
+
+        const pin = new PinElement(pinOptions);
+        /*
         const pin = new PinElement({
             background: this.location.colour ?? "#dc2626",
             borderColor: "#ffffff",
             glyphSrc: icon,
             scale: 1.3
         });
+         */
 
         const marker = new AdvancedMarkerElement({
             map: this.map,
