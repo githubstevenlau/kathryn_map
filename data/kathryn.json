@@ -25,7 +25,7 @@
       },
       {
         "src": "./images/bocca1.jpg",
-        "alt": "Bocca Social entrance",
+        "alt": "Bocca Social",
         "caption": "Menu"
       }
     ]
@@ -110,6 +110,7 @@
   {
     "id": "anne-frank-house",
     "title": "Anne Frank House",
+    "category": "museum",
     "description": "Visit to Anne Frank House on 26 April 2023",
     "position": {
       "lat": 52.3752,
@@ -170,6 +171,20 @@
         "caption": "Icebarcelona"
       }
     ],
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 1,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "saxcafe",
+    "title": "Sax Cafe",
+    "category": "restaurant",
+    "description": "Pizza and pasta for dinner on our first night in Barcelona on 7 April 2024",
+    "position": {
+      "lat": 41.39118195614276,
+      "lng": 2.196915936920944
+    },
     "groupId": "barcelona-2024",
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
     "order": 1,
