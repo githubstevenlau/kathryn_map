@@ -189,5 +189,19 @@
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
     "order": 1,
     "colour": "#2563eb"
+  },
+  {
+    "id": "parkguell",
+    "title": "Park Guell",
+    "category": "park",
+    "description": "Park Guell guided tour 8 April 2024",
+    "position": {
+      "lat": 41.41463959955516,
+      "lng": 2.1526944970858692
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 1,
+    "colour": "#2563eb"
   }
 ]
