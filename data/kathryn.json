@@ -259,5 +259,33 @@
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
     "order": 7,
     "colour": "#2563eb"
+  },
+  {
+    "id": "miromosaic",
+    "title": "Miró Mosaic",
+    "category": "gallery",
+    "description": "The Miró Mosaic on La Rambla, 9 April 2024",
+    "position": {
+      "lat": 41.38119257769005,
+      "lng": 2.173301109861527
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 8,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "barjaica",
+    "title": "Bar Jai-Ca",
+    "category": "restaurant",
+    "description": "Dinner at Bar Jai-Ca on 9 April 2024",
+    "position": {
+      "lat": 41.381727622316035,
+      "lng": 2.1884452621440964
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 9,
+    "colour": "#2563eb"
   }
 ]
