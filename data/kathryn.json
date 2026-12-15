@@ -187,7 +187,7 @@
     },
     "groupId": "barcelona-2024",
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
-    "order": 1,
+    "order": 2,
     "colour": "#2563eb"
   },
   {
@@ -201,7 +201,21 @@
     },
     "groupId": "barcelona-2024",
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
-    "order": 1,
+    "order": 3,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "pobleespanyol",
+    "title": "Poble Espanyol",
+    "category": "museum",
+    "description": "Examples of different Spanish architecture, 8 April 2024",
+    "position": {
+      "lat": 41.369088256902614,
+      "lng": 2.1469514978508744
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 4,
     "colour": "#2563eb"
   }
 ]
