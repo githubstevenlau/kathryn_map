@@ -287,5 +287,33 @@
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
     "order": 9,
     "colour": "#2563eb"
+  },
+  {
+    "id": "casabatllo",
+    "title": "Casa Batlló",
+    "category": "museum",
+    "description": "Visit to Gaudí's Casa Batlló on 10 April 2024",
+    "position": {
+      "lat": 41.39183008881468,
+      "lng": 2.165225094679686
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 10,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "barcelonaaquarium",
+    "title": "L'Aquàrium de Barcelona",
+    "category": "museum",
+    "description": "Visit the aquarium on 10 April 2024",
+    "position": {
+      "lat": 41.37697123270847,
+      "lng": 2.184655979608919
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 11,
+    "colour": "#2563eb"
   }
 ]
