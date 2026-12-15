@@ -217,5 +217,47 @@
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
     "order": 4,
     "colour": "#2563eb"
+  },
+  {
+    "id": "tablodecarmen",
+    "title": "Tablao de Carmen",
+    "category": "restaurant",
+    "description": "Flamenco show with dinner, 8 April 2024",
+    "position": {
+      "lat": 41.36893778939506,
+      "lng": 2.148909823270879
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 5,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "sagradafamilia",
+    "title": "Basilica of the Sagrada Familia",
+    "category": "museum",
+    "description": "Steven and Heath visit and guided tour of the Basilica de la Sagrada Familia on 9 Apr 2026 since Ellis was not feeling well in the morning.",
+    "position": {
+      "lat": 41.4036,
+      "lng": 2.1744
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 6,
+    "colour": "#2563eb"
+  },
+  {
+    "id": "laboqueria",
+    "title": "Mercat de la Boqueria",
+    "category": "shopping",
+    "description": "Snacks in La Boqueria on 9 April 2024",
+    "position": {
+      "lat": 41.38186062225868,
+      "lng": 2.171928619815542
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 7,
+    "colour": "#2563eb"
   }
 ]
