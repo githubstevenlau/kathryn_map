@@ -315,5 +315,19 @@
     "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
     "order": 11,
     "colour": "#2563eb"
+  },
+  {
+    "id": "viandbeers",
+    "title": "Vi & Beers",
+    "category": "restaurant",
+    "description": "Tapas for dinner on 10 April 2024",
+    "position": {
+      "lat":41.37423039361718,
+      "lng":2.16328136823822
+    },
+    "groupId": "barcelona-2024",
+    "groupTitle": "Kathryn, Ellis, Heath, and Steven Barcelona 7-11 April 2024",
+    "order": 12,
+    "colour": "#2563eb"
   }
 ]
